@@ -83,8 +83,8 @@
     "@eslint/js": "^10.0.1",
     "@types/archiver": "^8.0.0",
     "@types/node": "^26.6.11",
-    "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "archiver": "^8.0.0",
     "electron": "^45.6.1",
     "electron-builder": "^26.18.0",
@@ -95,6 +95,6 @@
     "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0",
     "typescript": "^7.0.2",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.75.0"
   }
 }
