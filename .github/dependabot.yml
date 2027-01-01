@@ -13,6 +13,10 @@ updates:
     versioning-strategy: increase
     schedule:
       interval: 'daily'
+    # typescript-eslint does not support TypeScript >=7 (peer: >=4.8.4 <6.1.0), keep on 6.x
+    ignore:
+      - dependency-name: 'typescript'
+        versions: ['>= 7']
     groups:
       npm:
         patterns:
